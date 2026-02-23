@@ -1,0 +1,41 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "poc_mb (dev)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "toolArgs": [
+        "--flavor",
+        "dev",
+        "--dart-define-from-file",
+        "env/dev.env"
+      ]
+    },
+    {
+      "name": "poc_mb (stg)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "toolArgs": [
+        "--flavor",
+        "stg",
+        "--dart-define-from-file",
+        "env/stg.env"
+      ]
+    },
+    {
+      "name": "poc_mb (prd)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "toolArgs": [
+        "--flavor",
+        "prd",
+        "--dart-define-from-file",
+        "env/prd.env"
+      ]
+    }
+  ]
+}
